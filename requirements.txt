@@ -1,0 +1,15 @@
+tensorflow
+torch
+transformers
+datasets
+evaluate
+accelerate
+gradio
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+nltk
+wordcloud
+safetensors

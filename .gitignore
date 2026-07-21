@@ -1,0 +1,17 @@
+# Trained Models
+*.keras
+*.h5
+*.hdf5
+*.safetensors
+
+transformer_complaint_model_final/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
